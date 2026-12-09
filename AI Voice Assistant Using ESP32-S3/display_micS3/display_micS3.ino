@@ -14,8 +14,8 @@
 Adafruit_GC9A01A tft(TFT_CS, TFT_DC, TFT_RST);
 
 // ================= WIFI =================
-const char* ssid = "Store";
-const char* password = "01234567890";
+const char* ssid = "Wifi Name";
+const char* password = "Wifi Password";
 
 // ================= SERVER =================
 const char* serverURL = "http://192.168.40.252:5001/transcribe";
