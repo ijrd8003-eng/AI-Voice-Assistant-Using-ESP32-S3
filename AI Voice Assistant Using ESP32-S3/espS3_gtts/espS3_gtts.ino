@@ -8,8 +8,8 @@
 
 Audio audio;
 
-const char* ssid     = "Store";
-const char* password = "01234567890";
+const char* ssid     = "Wifi Name";
+const char* password = "Wifi Password";
 
 void setup() {
   Serial.begin(115200);
