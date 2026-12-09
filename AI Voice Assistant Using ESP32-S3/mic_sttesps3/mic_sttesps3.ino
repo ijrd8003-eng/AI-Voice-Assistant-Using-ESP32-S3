@@ -4,11 +4,11 @@
 #include <algorithm>  // Add this for min/max functions
 
 // WiFi credentials
-const char* ssid = "Store";
-const char* password = "01234567890";
+const char* ssid = "Wifi Name";
+const char* password = "Wifi Password";
 
 // Server details
-const char* serverURL = "http://192.168.80.252:5000/transcribe";
+const char* serverURL = "Server Url/transcribe";
 
 // I2S pins for INMP441
 #define I2S_WS 7   // D8 - LRCLK
